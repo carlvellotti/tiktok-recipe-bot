@@ -1,12 +1,12 @@
 # 🍳 TikTok Recipe Extractor
 
-A beautiful web app that extracts recipes from TikTok cooking videos using Google Gemini 2.5 Pro's video understanding capabilities.
+A beautiful web app that extracts recipes from TikTok cooking videos using Google Gemini 3.5 Flash's video understanding capabilities.
 
 ## ✨ Features
 
 - 📱 Simple, intuitive interface for pasting TikTok URLs
 - 🎥 Processes video content AND captions
-- 🤖 AI-powered recipe extraction using Gemini 2.5 Pro
+- 🤖 AI-powered recipe extraction using Gemini 3.5 Flash
 - 📝 Beautiful, formatted recipe output
 - 🌓 Dark mode support
 - ⚡ Fast serverless processing on Vercel
@@ -57,14 +57,14 @@ Try it with this sample TikTok cooking video:
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
-- **AI**: Google Gemini 2.5 Pro (gemini-2.5-pro-preview-06-05)
+- **AI**: Google Gemini 3.5 Flash (gemini-3.5-flash)
 - **Deployment**: Vercel
 
 ## 🏗️ How It Works
 
 1. User pastes a TikTok video URL
 2. Backend fetches the video and caption using TikWM API
-3. Video is sent to Gemini 2.5 Pro for analysis
+3. Video is sent to Gemini 3.5 Flash for analysis
 4. AI watches the video and extracts:
    - Recipe title
    - Description
@@ -158,7 +158,7 @@ MIT
 
 ## 🙏 Credits
 
-- Powered by [Google Gemini 2.5 Pro](https://deepmind.google/technologies/gemini/)
+- Powered by [Google Gemini 3.5 Flash](https://deepmind.google/technologies/gemini/)
 - TikTok video data from [TikWM API](https://www.tikwm.com/)
 - Built with [Next.js](https://nextjs.org/) and [Tailwind CSS](https://tailwindcss.com/)
 
